@@ -3738,5 +3738,15 @@
     "postcards_traveling": 477311,
     "km_traveled": 459672280741,
     "laps_around_world": 11470300.0
+  },
+  {
+    "timestamp": "2026-12-11T23:04:22Z",
+    "members": 806272,
+    "countries": 208,
+    "postcards_received": 89506607,
+    "received_last_hour": 519,
+    "postcards_traveling": 475895,
+    "km_traveled": 459757645792,
+    "laps_around_world": 11472459.0
   }
 ]
